@@ -1,0 +1,24 @@
+# Source files
+src/
+
+# Config files
+tsconfig.json
+.eslintrc*
+.prettierrc*
+
+# Test files
+*.test.ts
+*.spec.ts
+__tests__/
+tests/
+coverage/
+
+# Development
+.git/
+.github/
+.vscode/
+*.log
+.env*
+
+# Build artifacts
+*.tsbuildinfo
